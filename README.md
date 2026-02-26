@@ -206,4 +206,4 @@ The app stores its configuration in `SharedPreferences`:
 
 ## License
 
-This project is private and not published to pub.dev.
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
