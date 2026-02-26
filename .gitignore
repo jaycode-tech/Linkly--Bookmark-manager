@@ -1,0 +1,135 @@
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+
+# IntelliJ related
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# VS Code
+.vscode/
+
+# Flutter/Dart/Pub related
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+/build/
+/coverage/
+pubspec.lock
+**/flutter_export_environment.sh
+**/Generated.xcconfig
+**/Flutter-*.xcconfig
+**/ephemeral/
+
+# Symbolication related
+app.*.symbols
+
+# Obfuscation related
+app.*.map.json
+
+# Android Studio will place build artifacts here
+/android/app/debug
+/android/app/profile
+/android/app/release
+
+# Android sensitive files
+/android/key.properties
+/android/app/*.jks
+/android/app/*.keystore
+/android/local.properties
+/android/.gradle/
+
+# iOS sensitive files
+/ios/Runner/GoogleService-Info.plist
+/ios/Flutter/Flutter.podspec
+/ios/Flutter/AppFrameworkInfo.plist
+**/ios/Pods/
+**/ios/.symlinks/
+
+# macOS
+/macos/Flutter/GeneratedPluginRegistrant.swift
+**/macos/Pods/
+
+# Environment & secrets
+.env
+.env.*
+*.env
+secrets.dart
+**/secrets/
+**/credentials/
+
+# API keys — NEVER commit these
+**/api_key*
+**/apikey*
+google-services.json
+GoogleService-Info.plist
+
+# Signing keys
+*.jks
+*.keystore
+*.p12
+*.p8
+*.pem
+*.cer
+*.mobileprovision
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Crash logs
+crash_log*
+*.crash
+*.ips
+
+# Generated files
+*.g.dart
+*.freezed.dart
+*.mocks.dart
+*.config.dart
+
+# Gemini agent artifacts
+.gemini/
+
+# macOS system files
+*.DS_Store
+Thumbs.db
+
+# Linux system files
+*~
+
+# Windows system files
+*.exe
+desktop.ini
+
+# Xcode user state
+**/xcuserdata/
+**/*.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist
+
+# Flutter platform build caches
+/windows/flutter/generated_plugin_registrant.cc
+/windows/flutter/generated_plugin_registrant.h
+/windows/flutter/generated_plugins.cmake
+/linux/flutter/generated_plugin_registrant.cc
+/linux/flutter/generated_plugin_registrant.h
+/linux/flutter/generated_plugins.cmake
+
+# Internal Agent Scripts
+/ios/*.rb
